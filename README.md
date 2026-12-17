@@ -2,7 +2,7 @@
 
 Source of the AffordCraft project page: **https://affordcraft.github.io/**
 
-Code: https://github.com/AffordCraft/AffordCraft
+Code: https://github.com/FlowerNeverFade/AffordCraft
 
 A static site (no build step): `index.html`, `static/css`, `static/js` (three.js is vendored under `static/js/vendor`), and media under `static/`. Preview locally with
 
